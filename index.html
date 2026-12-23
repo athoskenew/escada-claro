@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="escada">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Escada: Degraus, Espelho, Piso e Blondel | Escada Clara</title>
+  <meta name="description" content="Calcule quantos degraus tem sua escada, altura do espelho, largura do piso pela Fórmula de Blondel (2E + P) e o espaço mínimo necessário.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/escada/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/escada/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/escada/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/escada/visual.js?v=2.0.0" defer></script>
+  <script src="/escada/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Escada Clara",
+    "url": "https://ferramentasonline.site/escada/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de escadas pela Fórmula de Blondel: número de degraus, altura do espelho, profundidade do piso, inclinação e vão horizontal.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/escada/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19h5v-4h5v-4h5V6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Escada Clara</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Calculadora de Escada (Blondel)</h1>
+    <p>Calcule número de degraus, espelho, piso, inclinação e espaço horizontal pela Fórmula de Blondel.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Calculadora de escada">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="blondel" label="Modo de cálculo">
+        <option value="blondel">Degraus (Blondel)</option>
+        <option value="espaco">Testar espaço</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="form">
+        <div id="panel-blondel">
+          <div class="row2">
+            <ct-field id="e-alt" label="Altura piso a piso (cm)" type="text" inputmode="decimal" placeholder="Ex.: 280"></ct-field>
+            <ct-field id="e-esp" label="Espelho desejado (cm)" type="text" inputmode="decimal" value="17,5"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-espaco" hidden>
+          <div class="row2">
+            <ct-field id="s-alt" label="Altura piso a piso (cm)" type="text" inputmode="decimal" placeholder="Ex.: 280"></ct-field>
+            <ct-field id="s-comp" label="Comprimento disponível (cm)" type="text" inputmode="decimal" placeholder="Ex.: 420"></ct-field>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="soft">Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </div>
+
+      <div class="out" aria-live="polite" data-peek>
+        <div class="k-val" id="res-main">—</div>
+        <p class="k-note" id="res-sub">Informe a altura total de piso a piso (cm) para calcular os degraus.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <div class="out-actions">
+          <ct-button id="btn-copy" variant="soft">Copiar resumo</ct-button>
+        </div>
+        <div class="fig" id="fig"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="guias">
+    <h2>Guias práticos para projetar escadas</h2>
+    <div class="cards">
+      <a class="card" href="/escada/formula-de-blondel-como-calcular-escada-confortavel/">
+        <h3>Fórmula de Blondel: como calcular escada confortável</h3>
+        <p>Entenda a regra 2E + P = 63 a 64 cm e por que ela evita escadas cansativas ou perigosas.</p>
+      </a>
+      <a class="card" href="/escada/altura-ideal-do-espelho-e-piso-de-escada-nbr-9050/">
+        <h3>Altura do espelho e piso na NBR 9050</h3>
+        <p>Limites de 16 a 18 cm no espelho e 28 a 32 cm no piso para segurança e acessibilidade.</p>
+      </a>
+      <a class="card" href="/escada/quantos-degraus-para-pe-direito-de-280-a-300-cm/">
+        <h3>Quantos degraus para pé-direito de 2,80 m a 3,00 m</h3>
+        <p>Tabela pronta com quantidade de degraus, espelho exato e comprimento horizontal.</p>
+      </a>
+      <a class="card" href="/escada/espaco-minimo-para-escada-reta-em-l-ou-em-u/">
+        <h3>Espaço mínimo para escada reta, em L ou em U</h3>
+        <p>Quando o vão permite lance reto e quando vale quebrar com patamar em L ou U.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Outras ferramentas de reforma e obra</h2>
+    <div class="cards">
+      <a class="card" href="https://ferramentasonline.site/concreto/"><h3>Concreto Claro</h3><p>Calcule volume em m³, cimento, areia e brita para lajes e escadas.</p></a>
+      <a class="card" href="https://ferramentasonline.site/metragem/"><h3>Metragem Clara</h3><p>Estime pisos, porcelanato e tinta por m² de ambiente.</p></a>
+      <a class="card" href="https://ferramentasonline.site/iluminacao/"><h3>Iluminação Clara</h3><p>Dimensione lúmens e lâmpadas LED por cômodo.</p></a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print">
+  <div class="wrap"><div class="fine"><span>Escada Clara — Pré-dimensionamento informativo pela Fórmula de Blondel. Valide o projeto estrutural e o código de obras local com arquiteto ou engenheiro. Cálculo 100% local.</span></div></div>
+</footer>
+</body>
+</html>
